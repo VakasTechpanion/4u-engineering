@@ -134,12 +134,21 @@ function ContactPage() {
         Our team will respond quickly and reliably.
       </p>
 
-      <a
-        href="tel:+12144431002"
-        className="rounded-lg bg-blue-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-900 sm:text-base"
-      >
-        Call +1 214 443 1002
-      </a>
+      <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-4">
+        <a
+          href="tel:+12144431002"
+          className="rounded-lg bg-blue-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-900 sm:text-base"
+        >
+          Call +1 214 443 1002
+        </a>
+
+        <a
+          href="mailto:sales@4ueng.com"
+          className="rounded-lg border border-blue-800 bg-white px-5 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:text-base"
+        >
+          sales@4ueng.com
+        </a>
+      </div>
 
     </section>
   );

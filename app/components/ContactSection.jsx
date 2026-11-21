@@ -21,6 +21,15 @@ export default function ContactSection() {
         <p>
           <strong>Phone:</strong> +1 214 443 1002
         </p>
+        <p>
+          <strong>Email:</strong>{" "}
+          <a
+            href="mailto:sales@4ueng.com"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            sales@4ueng.com
+          </a>
+        </p>
       </div>
     </section>
   );
