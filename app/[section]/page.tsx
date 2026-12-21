@@ -143,10 +143,10 @@ function ContactPage() {
         </a>
 
         <a
-          href="mailto:sales@4ueng.com"
+          href="mailto:sales@4uengg.com"
           className="rounded-lg border border-blue-800 bg-white px-5 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:text-base"
         >
-          sales@4ueng.com
+          sales@4uengg.com
         </a>
       </div>
 

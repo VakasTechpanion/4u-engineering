@@ -24,10 +24,10 @@ export default function ContactSection() {
         <p>
           <strong>Email:</strong>{" "}
           <a
-            href="mailto:sales@4ueng.com"
+            href="mailto:sales@4uengg.com"
             className="font-semibold text-blue-700 hover:underline"
           >
-            sales@4ueng.com
+            sales@4uengg.com
           </a>
         </p>
       </div>
